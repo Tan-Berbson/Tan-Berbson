@@ -1,47 +1,39 @@
-<div align="center">
+<img src="assets/banner.svg" alt="Berbson Tan, Backend Developer" width="100%">
 
-# Berbson Tan
+## Tech Stack
 
-**Backend Developer | ASP.NET Core MVC | C# | SQL Server**
+<img src="assets/tech-stack.svg" alt="Tech stack: .NET Core, Windows Forms, SQL Server, Docker, React, TypeScript" width="100%" height="100">
 
-BS Information Technology student focused on building maintainable and scalable applications using the Microsoft .NET ecosystem.
+## Currently Learning
 
-</div>
+🔒 OWASP Security<br>
+📐 Software Design Principles<br>
+🏗️ Clean Architecture
 
----
+## Featured Projects
 
-## ⚙️ Tech Stack
+<table width="100%">
+  <tr>
+    <td width="72" align="center"><img src="assets/gradetracker-icon.png" width="48" alt="GradeTracker"></td>
+    <td>
+      <sub><b>MOBILE</b></sub><br>
+      <b>GradeTracker Mobile App</b><br>
+      Mobile app for tracking student grades.
+    </td>
+  </tr>
+</table>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/ASP.NET_Core_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/Windows_Forms-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
+<table width="100%">
+  <tr>
+    <td width="72" align="center"><img src="assets/gradetracker-icon.png" width="48" alt="GradeTracker"></td>
+    <td>
+      <sub><b>WEB</b></sub><br>
+      <b>GradeTracker Web Version</b><br>
+      Web version of GradeTracker built with .NET Core.
+    </td>
+  </tr>
+</table>
 
----
+## Career Goal
 
-## 📚 Currently Learning
-
-- Clean Architecture
-- CQRS & MediatR
-- Software Design Principles
-
----
-
-## 🚀 Featured Projects
-
-### Monthly Task Planner
-Task management application built with ASP.NET Core MVC and SQL Server.
-
-### Aral Muna
-Learning and productivity platform built using .NET technologies.
-
----
-
-## 🎯 Career Goal
-
-Become a Senior Software Engineer specializing in backend and enterprise application development.
+> Job-ready after graduation.
