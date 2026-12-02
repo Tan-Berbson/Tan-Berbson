@@ -2,7 +2,7 @@
 
 ## Tech Stack
 
-<img src="assets/tech-stack.svg" alt="Tech stack: .NET Core, Windows Forms, SQL Server, Docker, React, TypeScript" width="100%" height="100">
+<img src="assets/tech-stack.svg" alt="Tech Stack" width="100%" height="100">
 
 ## Currently Learning
 
@@ -12,27 +12,9 @@
 
 ## Featured Projects
 
-<table width="100%">
-  <tr>
-    <td width="72" align="center"><img src="assets/gradetracker-icon.png" width="48" alt="GradeTracker"></td>
-    <td>
-      <sub><b>MOBILE</b></sub><br>
-      <b>GradeTracker Mobile App</b><br>
-      Mobile app for tracking student grades.
-    </td>
-  </tr>
-</table>
+<img src="assets/project-mobile.svg" alt="GradeTracker Mobile App" width="100%">
 
-<table width="100%">
-  <tr>
-    <td width="72" align="center"><img src="assets/gradetracker-icon.png" width="48" alt="GradeTracker"></td>
-    <td>
-      <sub><b>WEB</b></sub><br>
-      <b>GradeTracker Web Version</b><br>
-      Web version of GradeTracker built with .NET Core.
-    </td>
-  </tr>
-</table>
+<img src="assets/project-web.svg" alt="GradeTracker Web Version" width="100%">
 
 ## Career Goal
 
